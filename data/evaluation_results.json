@@ -1,0 +1,29 @@
+[
+  {
+    "threshold": 0.7,
+    "query_count": 15,
+    "cache_hits": 5,
+    "cache_misses": 10,
+    "cache_hit_rate_percent": 33.33,
+    "average_latency_ms": 13.7,
+    "median_latency_ms": 12.65
+  },
+  {
+    "threshold": 0.8,
+    "query_count": 15,
+    "cache_hits": 4,
+    "cache_misses": 11,
+    "cache_hit_rate_percent": 26.67,
+    "average_latency_ms": 11.74,
+    "median_latency_ms": 11.41
+  },
+  {
+    "threshold": 0.9,
+    "query_count": 15,
+    "cache_hits": 1,
+    "cache_misses": 14,
+    "cache_hit_rate_percent": 6.67,
+    "average_latency_ms": 11.97,
+    "median_latency_ms": 11.79
+  }
+]

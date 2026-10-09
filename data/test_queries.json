@@ -1,0 +1,42 @@
+[
+  {
+    "category": "programming",
+    "queries": [
+      "Python nedir?",
+      "Python programlama dili ne işe yarar?",
+      "Python hangi alanlarda kullanılır?"
+    ]
+  },
+  {
+    "category": "databases",
+    "queries": [
+      "Veritabanı nedir?",
+      "Veritabanları ne amaçla kullanılır?",
+      "SQL ne işe yarar?"
+    ]
+  },
+  {
+    "category": "cybersecurity",
+    "queries": [
+      "Siber güvenlik nedir?",
+      "Bilgisayar sistemleri siber saldırılardan nasıl korunur?",
+      "Kimlik avı saldırısı nedir?"
+    ]
+  },
+  {
+    "category": "artificial_intelligence",
+    "queries": [
+      "Makine öğrenmesi nedir?",
+      "Yapay zekâ modelleri nasıl öğrenir?",
+      "Derin öğrenme nedir?"
+    ]
+  },
+  {
+    "category": "web_development",
+    "queries": [
+      "API nedir?",
+      "API ne işe yarar?",
+      "FastAPI ile API nasıl geliştirilir?"
+    ]
+  }
+]

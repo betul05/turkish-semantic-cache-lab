@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+sentence-transformers
+numpy
+pydantic-settings
+pytest
+httpx
