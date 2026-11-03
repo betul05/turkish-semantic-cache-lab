@@ -78,14 +78,7 @@ turkish-semantic-cache-lab/
 
 ## Getting Started
 
-### 1. Clone the repository
-
-```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd turkish-semantic-cache-lab
-```
-
-### 2. Create and activate a virtual environment
+### Create and activate a virtual environment
 
 macOS / Linux:
 
@@ -94,13 +87,13 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
+### Install dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### 4. Configure environment variables
+### Configure environment variables
 
 ```bash
 cp .env.example .env
@@ -108,7 +101,7 @@ cp .env.example .env
 
 The default configuration uses SQLite and the multilingual MiniLM embedding model.
 
-### 5. Start the API
+### Start the API
 
 ```bash
 python -m uvicorn app.main:app --reload
@@ -195,7 +188,3 @@ The tests cover cosine similarity, query validation, cache misses, repeated quer
 - Add per-query evaluation traces and repeated benchmark runs.
 - Compare cache-enabled and cache-disabled latency and cost.
 - Explore routing and semantic caching strategies for multiple models.
-
-## License
-
-A license has not been selected yet.
