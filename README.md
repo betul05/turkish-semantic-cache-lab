@@ -107,16 +107,6 @@ The default configuration uses SQLite and the multilingual MiniLM embedding mode
 python -m uvicorn app.main:app --reload
 ```
 
-Open the interactive API documentation:
-
-http://127.0.0.1:8000/docs
-
-Health check:
-
-```text
-GET /health
-```
-
 Submit a query:
 
 ```http
